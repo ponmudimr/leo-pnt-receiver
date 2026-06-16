@@ -1,45 +1,61 @@
-# Cognitive Opportunistic LEO-PNT Receiver System
+# 🛰️ Cognitive Opportunistic LEO-PNT Receiver System
 
-## Team 404 – Bannari Amman Institute of Technology
+**GPS down? No problem.** This project builds a GPS-independent Positioning, Navigation and Timing (PNT) receiver that hijacks signals never meant for navigation — Signals of Opportunity (SoOp) from Low Earth Orbit satellites — and turns them into a working position fix.
 
-### Overview
+> Built by **Team 404**, Bannari Amman Institute of Technology (BIT Sathy)
 
-This project aims to develop a GPS-independent Positioning, Navigation and Timing (PNT) receiver using Signals of Opportunity (SoOp) from Low Earth Orbit (LEO) satellites.
+---
 
-The system utilizes:
+## 🚀 The Idea
 
-* RTL-SDR Blog V4
-* Raspberry Pi 5
-* IMU Sensor
-* Doppler Shift Processing
-* Orbit Prediction using TLE Data
-* Machine Learning Signal Classification
-* Extended Kalman Filter Sensor Fusion
+GPS is precise, but it's also fragile — jammed or spoofed and you're blind. Meanwhile, the sky is full of LEO satellites (Orbcomm, Starlink, Iridium, etc.) constantly broadcasting signals for completely unrelated purposes. This receiver listens in, extracts Doppler shifts from those signals, cross-references predicted orbits, and fuses it all with inertial sensor data to estimate position — **without a single GPS signal**.
 
-### Objectives
+## 🧠 How It Works
 
-* Operate in GPS-denied environments
-* Detect and classify LEO satellite signals
-* Estimate position using Doppler measurements
-* Fuse inertial and RF measurements
-* Develop a low-cost indigenous prototype
+| Stage | What it does |
+|---|---|
+| 📡 RF Capture | RTL-SDR Blog V4 listens for LEO satellite transmissions |
+| 🛰️ Orbit Prediction | TLE data predicts where each satellite *should* be |
+| 〜 Doppler Processing | Measures frequency shift to infer relative motion |
+| 🤖 ML Signal Classification | Identifies which satellite/constellation is transmitting |
+| 🎯 Sensor Fusion | Extended Kalman Filter blends Doppler + IMU data into a position estimate |
 
-### Current Hardware
+## 🎯 Objectives
 
-* RTL-SDR Blog V4 ✓
-* Laptop (Testing Platform) ✓
-* Orbcomm Signal Reception (In Progress)
+- ✅ Operate in GPS-denied environments
+- ✅ Detect and classify LEO satellite signals
+- ✅ Estimate position using Doppler measurements
+- ✅ Fuse inertial and RF measurements
+- ✅ Build a low-cost, indigenous prototype
 
-### Repository Structure
+## 🔧 Hardware Status
 
-* docs/ → Documentation
-* images/ → Screenshots and diagrams
-* src/ → Source code
-* hardware/ → BOM and hardware files
-* data/ → Satellite recordings and TLE files
+| Component | Status |
+|---|---|
+| RTL-SDR Blog V4 | ✅ In hand |
+| Laptop (test platform) | ✅ Running |
+| Raspberry Pi 5 | 🔜 Planned |
+| IMU Sensor | 🔜 Planned |
+| Orbcomm Signal Reception | 🚧 In progress |
 
-### Author
+## 📁 Repository Structure
 
-Ponmudi M.R.
-Team 404
-BIT Sathy
+```
+├── docs/            → Documentation
+├── images/          → Screenshots and diagrams
+├── src/             → Source code
+│   ├── doppler_processing/
+│   ├── orbit_prediction/
+│   ├── imu_fusion/
+│   └── ml_classifier/
+├── hardware/         → BOM and hardware files
+│   └── antenna_designs/
+└── data/             → Satellite recordings and TLE files
+    ├── tle/
+    └── recordings/
+```
+
+## 👨‍🚀 Author
+
+**Ponmudi M.R.**
+Team 404 · BIT Sathy
