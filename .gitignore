@@ -1,0 +1,77 @@
+# ----- IQ / SDR captures & large binary data (never commit) -----
+*.raw
+*.bin
+*.iq
+*.cfile
+*.wav
+*.dat
+*.sigmf-data
+*.sigmf-meta
+data/captures/
+data/tle/
+data/*.npy
+data/*.npz
+*.png.tmp
+
+# Keep the data/ folder structure but not its contents
+!data/.gitkeep
+!images/.gitkeep
+
+# ----- Trained models (regenerate from captures) -----
+models/*.keras
+models/*.h5
+models/*.tflite
+*.ckpt
+*.pb
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ----- Tooling / IDE -----
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ----- Test / coverage -----
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ----- Credentials (Space-Track etc.) -----
+.env
+*.secret
+spacetrack_credentials*
