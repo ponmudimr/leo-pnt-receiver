@@ -1,6 +1,6 @@
 # Problem Statement — Cognitive Opportunistic LEO-PNT Receiver System
 
-**Project:** Final-year B.E. (ECE) project, Bannari Amman Institute of
+**Project:** Second-year B.E. (ECE) project, Bannari Amman Institute of
 Technology (BIT), Sathyamangalam, Tamil Nadu.
 **Team:** Team 404 — Ponmudi M R (22EC004), Dinesh, Pratiksha.
 **Category:** Defence innovation (iDEX / DRDO theme).

@@ -156,7 +156,7 @@ drop it in `data/`, and feed it to `doppler_solver.load_iq_*`.
 
 ## 👥 Team & Institution
 
-**Team 404** — Final-year B.E. Electronics & Communication Engineering
+**Team 404** — Second-year B.E. Electronics & Communication Engineering
 **Bannari Amman Institute of Technology (BIT)**, Sathyamangalam, Tamil Nadu
 
 | Member | Roll No. |
