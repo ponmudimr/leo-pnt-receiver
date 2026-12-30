@@ -159,11 +159,11 @@ drop it in `data/`, and feed it to `doppler_solver.load_iq_*`.
 **Team 404** — Second-year B.E. Electronics & Communication Engineering
 **Bannari Amman Institute of Technology (BIT)**, Sathyamangalam, Tamil Nadu
 
-| Member | Roll No. |
-|--------|----------|
-| Ponmudi M R | 22EC004 |
-| Dinesh | — |
-| Pratiksha | — |
+| Member |
+|--------|
+| Ponmudi M R |
+| Dinesh |
+| Pratiksha |
 
 Submitted toward the **iDEX / DRDO Defence Innovation Challenge** theme on
 Cognitive Opportunistic LEO-PNT Receiver Systems.

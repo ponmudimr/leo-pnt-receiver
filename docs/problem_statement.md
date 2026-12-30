@@ -2,7 +2,7 @@
 
 **Project:** Second-year B.E. (ECE) project, Bannari Amman Institute of
 Technology (BIT), Sathyamangalam, Tamil Nadu.
-**Team:** Team 404 — Ponmudi M R (22EC004), Dinesh, Pratiksha.
+**Team:** Team 404 — Ponmudi M R, Dinesh, Pratiksha.
 **Category:** Defence innovation (iDEX / DRDO theme).
 
 ---

@@ -4,7 +4,7 @@
 **Approx. coordinates:** 11.0205° N, 77.2257° E, ~420 m AMSL
 **Receiver:** RTL-SDR Blog V4 (R828D tuner), stub antenna (V-dipole upgrade pending)
 **Software:** SDRSharp (Windows), SatDump v1.2.2, Fldigi 4.2.11, JAERO v1.0.4.13
-**Logged by:** Team 404 — Ponmudi M R (22EC004), Dinesh, Pratiksha
+**Logged by:** Team 404 — Ponmudi M R, Dinesh, Pratiksha
 
 > All frequencies confirmed by direct reception. Times are local (IST, UTC+5:30)
 > unless noted. This log seeds the `signal_classifier.py` label set and the
